@@ -1,7 +1,7 @@
 🐱 PersianPet
 A tiny virtual companion. A whole lot of personality.
 <p align="center">
-  <img src="PersianPet/assets/persianpet.webp" alt="PersianPet running on the M5StickC Plus 2" width="650">
+  <img src="PersianPet/assets/persianpet.jpg" alt="PersianPet running on the M5StickC Plus 2" width="650">
 </p><p align="center">
   <strong>Bring a little Persian cat to life in the palm of your hand!</strong>
 </p><p align="center">
