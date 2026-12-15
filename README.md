@@ -2,21 +2,21 @@
 
 ### A tiny virtual companion. A whole lot of personality.
 
-\<p align="center">
-&#x20; \<img src="assets/persianpet.jpg" alt="PersianPet running on M5StickC Plus 2" width="500">
-\</p>
+<p align="center">
+  <img src="assets/persianpet.jpg" alt="PersianPet running on M5StickC Plus 2" width="500">
+</p>
 
-\<p align="center">
-&#x20; \<strong>Bring a little Persian cat to life in the palm of your hand!\</strong>
-\</p>
+<p align="center">
+  <strong>Bring a little Persian cat to life in the palm of your hand!</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-ESP32-blue](https://img.shields.io/badge/Platform-ESP32-blue)">
-&#x20; \<img src="[https://img.shields.io/badge/Device-M5StickC%20Plus%202-orange](https://img.shields.io/badge/Device-M5StickC%20Plus%202-orange)">
-&#x20; \<img src="[https://img.shields.io/badge/Language-C%2B%2B-blue](https://img.shields.io/badge/Language-C%2B%2B-blue)">
-&#x20; \<img src="[https://img.shields.io/badge/Framework-Arduino-00979D](https://img.shields.io/badge/Framework-Arduino-00979D)">
-&#x20; \<img src="[https://img.shields.io/badge/License-PolyForm%20Noncommercial-purple](https://img.shields.io/badge/License-PolyForm%20Noncommercial-purple)">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-ESP32-blue" alt="ESP32">
+  <img src="https://img.shields.io/badge/Device-M5StickC%20Plus%202-orange" alt="M5StickC Plus 2">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue" alt="C++">
+  <img src="https://img.shields.io/badge/Framework-Arduino-00979D" alt="Arduino">
+  <img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-purple" alt="PolyForm Noncommercial">
+</p>
 
 ---
 
@@ -32,23 +32,27 @@ Watch it blink, look around, stretch, sleep, react to movement, and express itse
 
 ## 🎮 Features
 
-| Feature                | Description                                                   |
-| ---------------------- | ------------------------------------------------------------- |
-| 🐾 Animated pet        | Multiple pixel-art animations and expressions.                |
-| 🎭 Personality         | Spontaneous behaviors that make every interaction feel alive. |
-| 👀 Expressions         | Blinking, looking around, shaking, and curious reactions.     |
-| 💤 Sleep mode          | Your pet rests after periods of inactivity.                   |
-| 🤸 Animations          | Stretching, falling, and recovery animations.                 |
-| 🔄 Motion detection    | Uses the built-in IMU to detect movement and orientation.     |
-| 🔋 Battery indicator   | Displays the device's real battery percentage.                |
-| 💡 Brightness control  | Adjustable screen brightness.                                 |
-| 🎮 Button interactions | Physical buttons trigger different pet reactions.             |
+| Feature | Description |
+|---|---|
+| 🐾 Animated pet | Multiple pixel-art animations and expressions. |
+| 🎭 Personality | Spontaneous behaviors that make every interaction feel alive. |
+| 👀 Expressions | Blinking, looking around, shaking, and curious reactions. |
+| 💤 Sleep mode | Your pet rests after periods of inactivity. |
+| 🤸 Animations | Stretching, falling, and recovery animations. |
+| 🔄 Motion detection | Uses the built-in IMU to detect movement and orientation. |
+| 🔋 Battery indicator | Displays the device's real battery percentage. |
+| 💡 Brightness control | Adjustable screen brightness. |
+| 🎮 Button interactions | Physical buttons trigger different pet reactions. |
 
 ## 📸 Gallery
 
-\<p align="center">   \<img src="assets/persianpet.jpg" width="75%" alt="PersianPet device"> \</p>
+<p align="center">
+  <img src="assets/persianpet.jpg" width="75%" alt="PersianPet device">
+</p>
 
-\<p align="center">   \<em>More photos and animation previews coming soon!\</em> \</p>
+<p align="center">
+  <em>More photos and animation previews coming soon!</em>
+</p>
 
 ## 🛠️ Hardware requirements
 
@@ -187,8 +191,8 @@ See the [LICENSE](LICENSE) file for the complete terms.
 
 ---
 
-\<p align="center">
-&#x20; Made with ❤️, C++, and a little pixel-art cat.
-&#x20; \<br>
-&#x20; \<strong>PersianPet — Your pocket-sized Persian companion. 🐱\</strong>
-\</p>
+<p align="center">
+  Made with ❤️, C++, and a little pixel-art cat.
+  <br>
+  <strong>PersianPet — Your pocket-sized Persian companion. 🐱</strong>
+</p>
